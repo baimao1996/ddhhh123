@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自助</title>
+    <style>
+        /* 简单样式优化页面显示 */
+        body {
+            margin: 0;
+            padding: 50px;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .jump-link {
+            display: block;
+            text-align: center;
+            font-size: 18px;
+            color: #fff;
+            background-color: #2383e2;
+            text-decoration: none;
+            padding: 12px 0;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            transition: background-color 0.3s;
+        }
+        .jump-link:hover {
+            background-color: #1d6fe0;
+        }
+        .jump-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            color: #fff;
+            background-color: #38f;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .jump-btn:hover {
+            background-color: #2d78f4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>前往自助</h1>
+        
+        <a href="http://s1sss1.tlxzz.ke.zjacbc.com:2022" target="_blank" class="jump-link">点击此处跳转</a>
+        
+        <button class="jump-btn" onclick="window.open('http://s1sss1.tlxzz.ke.zjacbc.com:2022', '_blank')"></button>
+    </div>
+
+    <script>
+        // 若需在当前窗口跳转，可将onclick中的window.open替换为window.location.href
+        // 示例：onclick="window.location.href='http://s1sss1.tlxzz.ke.zjacbc.com:2022'"
+    </script>
+</html>
